@@ -12,5 +12,6 @@
 - [Deploying to Vercel](#deploying-to-vercel)
 - [Troubleshooting](#troubleshooting)
 - [Development](#development)
+- [Feedback and ideas](#feedback-and-ideas)
 
-[Repository](https://github.com/LienThuan04/Discord-Github-Profile) · [Lanyard](https://discord.gg/lanyard)
+[Repository](https://github.com/LienThuan04/Discord-Github-Profile) · [Lanyard](https://discord.gg/lanyard) · [Suggest a theme](https://lianharman.netlify.app)
