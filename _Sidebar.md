@@ -1,4 +1,4 @@
-**Discord-Github-Profile**
+**Discord-PULSE**
 
 - [Contents](#contents)
 - [Card Studio](#card-studio)
